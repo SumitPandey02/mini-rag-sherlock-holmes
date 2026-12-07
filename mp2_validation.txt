@@ -1,0 +1,96 @@
+MP2 validation evidence
+Generated: 2026-12-07T07:34:40.374573+00:00
+Questions: 5
+
+========================================================================
+ID: q1_red_headed_league_assistant
+Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+
+ANSWER:
+The assistant working at Jabez Wilson's pawnshop was Vincent Spaulding. His real identity was actually a criminal named John Clay, who was involved in the scheme related to the Red-Headed League (The Red-Headed League — Holmes Investigates).
+
+Expected source: 01_red_headed_league.txt
+Source match: PASS
+Facts matched: 2/5 -> Vincent Spaulding, John Clay
+Latency: 3491ms
+Cost: $0.000105
+
+Citations:
+  - The Red-Headed League — The Strange Work (01_red_headed_league.txt, score 0.5908)
+  - The Red-Headed League — The Red-Headed League (01_red_headed_league.txt, score 0.5642)
+  - The Red-Headed League — The Vacancy in the Red-Headed League (01_red_headed_league.txt, score 0.5585)
+
+========================================================================
+ID: q2_speckled_band_murder_weapon
+Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+
+ANSWER:
+Julia Stoner was killed by a snake that Doctor Roylott had trained to climb the bell-rope through the ventilator and bite her as she lay in bed. The method was discovered by Holmes, who realized that the snake's bite left no visible mark due to its tiny puncture and quick action. He deduced this after examining the circumstances surrounding Julia's death, including the locked room and the bolted bed that prevented her from moving out of range of the snake. This explanation is detailed in "The Adventure of the Speckled Band" (The Explanation).
+
+Expected source: 02_speckled_band.txt
+Source match: PASS
+Facts matched: 4/6 -> snake, ventilator, bell-rope, Doctor Roylott
+Latency: 2811ms
+Cost: $0.000145
+
+Citations:
+  - The Adventure of the Speckled Band — Stoke Moran and Doctor Roylott (02_speckled_band.txt, score 0.5301)
+  - The Adventure of the Speckled Band — The Death of Julia Stoner (02_speckled_band.txt, score 0.4871)
+  - The Adventure of the Speckled Band — The Vigil (02_speckled_band.txt, score 0.4848)
+
+========================================================================
+ID: q3_blue_carbuncle_peterson
+Q: Who found the blue carbuncle inside the Christmas goose, and what was his job?
+
+ANSWER:
+The blue carbuncle was found by Peterson's wife while they were preparing the goose for the table. Peterson's job was that of a commissionaire (a type of doorman or porter). (Source: The Adventure of the Blue Carbuncle — The Hat and the Goose)
+
+Expected source: 03_blue_carbuncle.txt
+Source match: PASS
+Facts matched: 2/2 -> Peterson, commissionaire
+Latency: 2449ms
+Cost: $0.000105
+
+Citations:
+  - The Adventure of the Blue Carbuncle — The Hat and the Goose (03_blue_carbuncle.txt, score 0.6260)
+  - The Adventure of the Blue Carbuncle — The Adventure of the Blue Carbuncle (03_blue_carbuncle.txt, score 0.5296)
+  - The Adventure of the Blue Carbuncle — Tracing Henry Baker (03_blue_carbuncle.txt, score 0.5194)
+
+========================================================================
+ID: q4_engineers_thumb_press
+Q: What was the hydraulic press at Eyford actually being used to make?
+
+ANSWER:
+The hydraulic press at Eyford was actually being used to stamp counterfeit half-crowns from a base alloy of nickel and tin. The metal coating on the press floor was the residue of this stamping. (The Adventure of the Engineer's Thumb — The Coining Operation)
+
+Expected source: 04_engineers_thumb.txt
+Source match: PASS
+Facts matched: 2/2 -> counterfeit, half-crowns
+Latency: 2211ms
+Cost: $0.000104
+
+Citations:
+  - The Adventure of the Engineer's Thumb — The Hydraulic Press (04_engineers_thumb.txt, score 0.5161)
+  - The Adventure of the Engineer's Thumb — The Coining Operation (04_engineers_thumb.txt, score 0.4755)
+  - The Adventure of the Engineer's Thumb — Arrival at the House (04_engineers_thumb.txt, score 0.3991)
+
+========================================================================
+ID: q5_scandal_plan_failure
+Q: How did Irene Adler outwit Holmes's plan to recover the photograph?
+
+ANSWER:
+Irene Adler outwitted Holmes's plan by recognizing him in his disguise as a clergyman. After Holmes executed his plan, she took the photograph from its hiding place but then replaced it with a photograph of herself and a letter addressed to Holmes. This letter indicated that she was aware of his intentions and had left the country, taking the original photograph with her. (Source: A Scandal in Bohemia — Irene Adler Wins)
+
+Expected source: 05_scandal_in_bohemia.txt
+Source match: PASS
+Facts matched: 3/3 -> disguise, clergyman, left the country
+Latency: 2867ms
+Cost: $0.000126
+
+Citations:
+  - A Scandal in Bohemia — The Smoke and Fire Plan (05_scandal_in_bohemia.txt, score 0.6710)
+  - A Scandal in Bohemia — The Execution (05_scandal_in_bohemia.txt, score 0.6475)
+  - A Scandal in Bohemia — Irene Adler Wins (05_scandal_in_bohemia.txt, score 0.6378)
+
+========================================================================
+Source-match: 5/5
